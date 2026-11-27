@@ -2,7 +2,7 @@
 
 A redesigned Request for Information (RFI) flow for Evolve's owner acquisition funnel. The goal: **get more owners to finish the RFI without lowering the quality of the leads sent to sales.**
 
-- **Live prototype:** _add the Netlify link_
+- **Live prototype:** _added after the first deploy_
 - **Built by:** Sofia Flores, for the Evolve Senior Product Designer, Growth case study
 
 > Built for a hiring exercise. Not affiliated with Evolve. Claims shown (fees, guarantee, ratings, booking sites) are taken from Evolve's public owner landing page. Addresses, the property lookup and the service-area check are mocked.
@@ -115,3 +115,5 @@ npm run dev
 ```
 
 Build with `npm run build`; the output is in `dist/`.
+
+Every push to `main` publishes the prototype to GitHub Pages (`.github/workflows/deploy.yml`). `netlify.toml` is included if you'd rather connect the repo to Netlify.
