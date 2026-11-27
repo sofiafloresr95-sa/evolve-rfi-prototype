@@ -55,13 +55,21 @@ Not changed: Evolve's own property-type wording, first and last name as separate
 
 ## 3. Lift I expect and how I'd validate it
 
-These are planning estimates to size the tests, not predictions:
+These are planning estimates to size the tests, not predictions.
 
-| Step | Today | Expected | Main levers |
+**Method.** The brief gives each drop-off as a share of everyone who starts. That hides how bad each step is on its own: if fewer owners leave at the address step, more reach the contact step, so the two numbers can't simply be subtracted. So I looked at each step on its own, assumed about 1% of owners are lost at each of the other steps, and applied a relative improvement to the two problem steps. The improvement ranges are my judgment. Published form tests (autocomplete, multi-step forms, explaining why a field is needed) often report bigger wins, but those are case studies published because they won, so I scaled them down to what a single solid A/B test usually achieves.
+
+Per 100 owners who start the RFI:
+
+| | Today | With the changes | Main levers |
 | --- | --- | --- | --- |
-| Address | 30% of starters drop | 22–26% | Autocomplete, reason + privacy note, prefill |
-| Contact | 35% of starters drop | 27–31% | "Why we ask", summary of answers, intent-based copy, better validation |
-| Overall completion | ~33% | ~40–45% | Combined, plus fewer ineligible owners reaching contact |
+| Reach the address step | ~99 | ~99 | (Variant C changes who starts; measured separately) |
+| Leave at the address step (step on its own) | 30% | 22–26% (13–27% relative improvement) | Autocomplete, reason + privacy note, bedroom prefill |
+| Reach the contact step | ~68 | ~72–76 | More owners get past the address step |
+| Leave at the contact step (step on its own) | ~51% (35 of ~68) | ~38–46% (10–25% relative improvement) | "Why we ask", summary of answers, intent-based copy, better validation |
+| **Complete the RFI** | **~33** | **~39–47** | Combined, plus fewer ineligible owners reaching contact |
+
+**What this shows:** about half of the owners who reach the contact step leave there, which is far worse than the brief's 35% suggests at first glance. That's why most of the changes focus on that step.
 
 Variant C's hero should also raise the **start rate** (visitors who answer question 1). That is measured separately from completion.
 
