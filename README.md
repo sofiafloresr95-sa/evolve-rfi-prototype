@@ -111,6 +111,8 @@ That's how ~33% becomes a planning range of roughly 39–47%, with ~40% as the n
 
 I used Claude across the whole loop: research, audit, design exploration, code and testing.
 
+**Where it sped me up**
+
 
 - **Research synthesis:** pulling together evidence on form drop-off, message match for search vs. social traffic, and explaining why fields are needed (Baymard, Nielsen Norman Group) in minutes instead of hours.
 - **Auditing the live flow:** validating my initial findings and surfacing the real question order, that the contact step is already last, and that the landing page's CTAs point to three different form URLs.
@@ -123,7 +125,6 @@ I used Claude across the whole loop: research, audit, design exploration, code a
 - **Its first lift math was wrong.** It subtracted drop-offs that the brief measures against all starters. Pushing for a step-by-step explanation exposed the mistake, and the corrected version surfaced the most useful insight: the contact step loses about half of the owners who reach it.
 - **Copy needed an honesty check.** I removed reassurances we couldn't guarantee ("No spam") and flagged the "free earning estimate" as an assumption to confirm.
 - **Visual bugs only showed up in testing,** like the reviewer panel covering the form and a duplicated trust block on desktop.
-- **Tooling limits:** deploying to Netlify was blocked from its environment, so we switched to GitHub Pages.
 
 **Takeaway:** AI made it realistic to go from research to a tested, deployed prototype in one loop. The value was in speed and breadth. The judgment calls (what to test, what to promise owners, when a number didn't add up) stayed with me.
 
