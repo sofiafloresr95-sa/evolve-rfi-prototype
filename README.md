@@ -23,8 +23,8 @@ A redesigned Request for Information (RFI) flow for Evolve's owner acquisition f
 The **reviewer panel** (bottom right) switches variants and shows exactly what sales would receive and every analytics event the flow fires.
 
 Paths worth clicking:
-- **Hot lead:** whole home → `142 Aspen` → 4 bedrooms, furnished → short-term rental → as soon as possible → book a call.
-- **Nurture lead:** timeshare → not sure → `Destin` → studio, unfurnished → still buying → no firm timeframe.
+- **Hot lead:** whole home → `142 Aspen` → 4 bedrooms, furnished → currently renting: yes → as soon as possible → book a call.
+- **Nurture lead:** timeshare → not sure → `Destin` → studio, unfurnished → currently renting: no → no firm timeframe.
 - **Ineligible:** private room → No → friendly exit.
 - **Out of area:** whole home → `142 Aspen Lane` → waitlist.
 

@@ -280,10 +280,8 @@ export function DetailsStep(props: { answers: Answers; why: boolean; onDone: (be
 /* ---------- steps 4 + 5 ---------- */
 
 export const RENTING_CHOICES: Choice<Renting>[] = [
-  { value: 'short_term', label: 'Yes, as a short-term rental', desc: 'Airbnb, Vrbo or similar' },
-  { value: 'long_term', label: 'Yes, to long-term tenants' },
-  { value: 'not_yet', label: 'No, not yet' },
-  { value: 'buying', label: "I'm still buying it" },
+  { value: 'yes', label: 'Yes' },
+  { value: 'no', label: 'No' },
 ]
 
 export const TIMELINE_CHOICES: Choice<Timeline>[] = [
