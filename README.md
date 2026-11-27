@@ -57,7 +57,7 @@ Not changed: Evolve's own property-type wording, first and last name as separate
 
 **My hypothesis: completion goes from about 33% to roughly 40%.** No one can predict the real number before testing. Results like these vary a lot by audience, traffic source, device and season, and published test results are skewed toward the wins. I use these numbers for two things only: to decide which step to fix first, and to size the test (how many owners we need to detect a lift of this size). The first A/B test tells us the real effect for Evolve's owners, and that becomes the benchmark for every test after it.
 
-**Step 1. What the brief tells us, per 100 owners who start:** about 30 leave at the address step, 35 more leave at the contact step, and about 33 finish. The other 1–2 are lost at the easier questions.
+**Step 1. Read from the brief, per 100 owners who start:** about 30 leave at the address step, 35 more leave at the contact step, and about 33 finish. The other 1–2 are lost at the easier questions.
 
 **Step 2. Each step on its own.** The brief counts every drop-off out of the original 100, but each step only sees the owners who reached it:
 
