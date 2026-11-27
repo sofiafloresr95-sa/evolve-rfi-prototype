@@ -103,6 +103,7 @@ That's how ~33% becomes a planning range of roughly 39–47%, with ~40% as the n
 
 - **Eligibility rules:** no private rooms in a home the owner lives in, no non-deeded timeshares, kitchen required (from Evolve's public "is my home a good fit" content). See `src/config/eligibility.ts`.
 - **Data and services:** a property lookup can prefill bedrooms; a service-area check exists; owners can receive an earning estimate by email; advisors can take booked calls.
+- **Revenue claim:** the hero's "18% more revenue than the market average" comes from Evolve's owner page; in production it needs the same methodology note Evolve shows there.
 - **Lead score:** the weights are hypotheses to calibrate against historical lead-to-signup data with Sales Ops. See `src/config/scoring.ts`.
 
 ## 5. AI workflow

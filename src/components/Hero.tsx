@@ -22,10 +22,17 @@ export function HeroCopy({ flags }: { flags: Flags }) {
   )
 }
 
-/** Proof from Evolve's current owner page. Beside the headline on desktop, under the question on mobile. */
+/**
+ * Proof from Evolve's current owner page. Beside the headline on desktop, under the question on mobile.
+ * The revenue claim leads because it's the only proof about the owner's own outcome.
+ * In production it needs the same methodology note Evolve uses on its site.
+ */
 export function Trust({ className }: { className: string }) {
   return (
     <div className={`trust ${className}`}>
+      <p className="trust-lead">
+        <strong>18% more revenue</strong> than the market average
+      </p>
       <div className="trust-rating">
         <Stars />
         <span>4.8 average guest rating</span>
