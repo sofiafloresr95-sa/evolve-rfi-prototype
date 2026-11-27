@@ -85,6 +85,7 @@ Variant C's hero should also raise the **start rate** (visitors who answer quest
 - **Address:** try asking for ZIP code only and collecting the full address on the sales call.
 - **Diagnose before the next test:** field-level analytics (which field people leave on, error rates) and session recordings, plus a few owner interviews.
 - **Bigger swing:** show a real earning estimate range before the contact step, if the data allows.
+- **Look at the page, not just the form:** add a short "How it works" section that sets expectations (including that an advisor will reach out) and a "Who is Evolve" section with proof, so owners arrive at the contact step already knowing what happens next. Test it separately, measuring start rate, contact-step drop-off and qualified-lead rate. A follow-up test could repeat the first question at the end of "How it works", so owners can start right where they finish reading.
 
 ## 4. Assumptions to confirm with Evolve
 
