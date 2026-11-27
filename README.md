@@ -117,6 +117,16 @@ I used Claude across the whole loop: research, audit, design exploration, code a
 - **Design exploration:** I generated and compared several hero variants and the full flow on a design canvas, then moved the winning direction into code.
 - **Code and testing:** it framed the React app, the eligibility and scoring config, and the analytics layer, and clicked through every path (hot, nurture, ineligible, out of area, control) in a test browser on desktop and mobile.
 
+**Where it slowed me down or needed correcting**
+
+- **It made assumptions I had to catch.** It first put the address question first without knowing the live flow, and it invented its own property types. I had to steer it back to Evolve's real order and answer options.
+- **Its first lift math was wrong.** It subtracted drop-offs that the brief measures against all starters. Pushing for a step-by-step explanation exposed the mistake, and the corrected version surfaced the most useful insight: the contact step loses about half of the owners who reach it.
+- **Copy needed an honesty check.** I removed reassurances we couldn't guarantee ("No spam") and flagged the "free earning estimate" as an assumption to confirm.
+- **Visual bugs only showed up in testing,** like the reviewer panel covering the form and a duplicated trust block on desktop.
+- **Tooling limits:** deploying to Netlify was blocked from its environment, so we switched to GitHub Pages.
+
+**Takeaway:** AI made it realistic to go from research to a tested, deployed prototype in one loop. The value was in speed and breadth. The judgment calls (what to test, what to promise owners, when a number didn't add up) stayed with me.
+
 ## Code map
 
 ```
