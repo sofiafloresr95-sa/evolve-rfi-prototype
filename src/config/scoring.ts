@@ -2,12 +2,12 @@
 // The weights are a hypothesis: calibrate them against historical
 // lead-to-signup conversion with Sales Ops before relying on them.
 
-export type Timeline = 'asap' | 'within_90_days' | 'exploring'
+export type Timeline = 'asap' | 'within_90_days' | 'within_6_months' | 'no_timeframe'
 export type Renting = 'short_term' | 'long_term' | 'not_yet' | 'buying'
 export type Furnished = 'furnished' | 'partly' | 'unfurnished'
 export type Tier = 'hot' | 'warm' | 'nurture'
 
-export const TIMELINE_POINTS: Record<Timeline, number> = { asap: 3, within_90_days: 2, exploring: 0 }
+export const TIMELINE_POINTS: Record<Timeline, number> = { asap: 3, within_90_days: 2, within_6_months: 1, no_timeframe: 0 }
 export const RENTING_POINTS: Record<Renting, number> = { short_term: 3, long_term: 2, not_yet: 1, buying: 0 }
 export const FURNISHED_POINTS: Record<Furnished, number> = { furnished: 2, partly: 1, unfurnished: 0 }
 

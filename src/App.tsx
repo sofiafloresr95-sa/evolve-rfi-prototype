@@ -195,9 +195,9 @@ export default function App() {
       case 'timeline':
         return (
           <ChoiceStep
-            title="How soon would you like to get started?"
+            title="How soon would you like to start?"
             chip={chip}
-            note="Just exploring? That's fine. We'll send your estimate so you can take your time."
+            note="No firm timeframe? That's fine. We'll send your estimate so you can take your time."
             choices={TIMELINE_CHOICES}
             selected={answers.timeline}
             onPick={(v) => {

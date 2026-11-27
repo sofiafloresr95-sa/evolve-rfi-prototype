@@ -289,7 +289,8 @@ export const RENTING_CHOICES: Choice<Renting>[] = [
 export const TIMELINE_CHOICES: Choice<Timeline>[] = [
   { value: 'asap', label: 'As soon as possible' },
   { value: 'within_90_days', label: 'Within 90 days' },
-  { value: 'exploring', label: "I'm just exploring" },
+  { value: 'within_6_months', label: 'Within the next 6 months' },
+  { value: 'no_timeframe', label: 'No firm timeframe' },
 ]
 
 /* ---------- step 6: contact ---------- */
@@ -297,7 +298,8 @@ export const TIMELINE_CHOICES: Choice<Timeline>[] = [
 export function ContactStep(props: { answers: Answers; why: boolean; summary: string[]; onChange: (patch: Partial<Answers>) => void; onSubmit: () => void }) {
   const [tried, setTried] = useState(false)
   const a = props.answers
-  const exploring = a.timeline === 'exploring'
+  // Owners with no firm timeframe get softer, estimate-first copy instead of a push toward a call.
+  const exploring = a.timeline === 'no_timeframe'
   const bad = {
     first: !a.firstName.trim(),
     last: !a.lastName.trim(),

@@ -24,7 +24,7 @@ The **reviewer panel** (bottom right) switches variants and shows exactly what s
 
 Paths worth clicking:
 - **Hot lead:** whole home → `142 Aspen` → 4 bedrooms, furnished → short-term rental → as soon as possible → book a call.
-- **Nurture lead:** timeshare → not sure → `Destin` → studio, unfurnished → still buying → just exploring.
+- **Nurture lead:** timeshare → not sure → `Destin` → studio, unfurnished → still buying → no firm timeframe.
 - **Ineligible:** private room → No → friendly exit.
 - **Out of area:** whole home → `142 Aspen Lane` → waitlist.
 
@@ -48,7 +48,7 @@ I audited the live flow (without submitting). The current order is: how would yo
 | **Address as one autocomplete field** with a manual fallback, a reason, and a privacy note. Out-of-market addresses go to a waitlist. | Less typing on mobile, fewer validation errors, clear reason for asking. |
 | **Bedrooms prefilled** from a property lookup; bedrooms and furnished on one screen. | Confirming is faster than typing. One step fewer. |
 | **"Why we ask" copy only where it matters** (property type, address, email, phone). | Explanations reduce privacy worries, but adding a line to every obvious question just adds reading. |
-| **Contact step rebuilt:** answer summary chips, explained email and phone, phone auto-formatting, inline errors, button text that matches intent ("Send my estimate" for owners just exploring). | Shows progress and value right where 35% leave, and only promises what's true. |
+| **Contact step rebuilt:** answer summary chips, explained email and phone, phone auto-formatting, inline errors, button text that matches intent ("Send my estimate" for owners with no firm timeframe). | Shows progress and value right where 35% leave, and only promises what's true. |
 | **Lead score and three endings.** Hot books a call, Warm gets a call, Nurture gets the estimate by email. | More owners can finish without being pushed to a call, and sales gets a priority signal. |
 
 Not changed: Evolve's own property-type wording, first and last name as separate fields, and every data point sales needs today.
@@ -93,7 +93,7 @@ That's how ~33% becomes a planning range of roughly 39–47%, with ~40% as the n
 - When a test ends, replace the assumed improvement with the measured one and re-rank what to fix next.
 
 **If testing didn't show improvement:**
-- **Contact:** try making phone optional for owners who choose "just exploring", or ask for email first and phone after the estimate is shown.
+- **Contact:** try making phone optional for owners who choose "No firm timeframe", or ask for email first and phone after the estimate is shown.
 - **Address:** try asking for ZIP code only and collecting the full address on the sales call.
 - **Diagnose before the next test:** field-level analytics (which field people leave on, error rates) and session recordings, plus a few owner interviews.
 - **Bigger swing:** show a real earning estimate range before the contact step, if the data allows.
