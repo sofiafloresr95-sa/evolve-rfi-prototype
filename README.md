@@ -107,7 +107,16 @@ That's how ~33% becomes a planning range of roughly 39–47%, with ~40% as the n
 
 ## 5. AI workflow
 
-_Fill in with your own experience for the video:_ where AI sped you up (research synthesis, auditing the live flow, design variants, generating the code and tests) and where it slowed you down or needed correction (for example, reordering questions without knowing the live flow, brand-accurate copy, layout fixes found in testing).
+**How I used AI**
+
+I used Claude across the whole loop: research, audit, design exploration, code and testing.
+
+**Where it sped me up**
+
+- **Research synthesis:** pulling together evidence on form drop-off, message match for search vs. social traffic, and explaining why fields are needed (Baymard, Nielsen Norman Group) in minutes instead of hours.
+- **Auditing the live flow:** validating my initial findings and surfacing the real question order, that the contact step is already last, and that the landing page's CTAs point to three different form URLs.
+- **Design exploration:** I generated and compared several hero variants and the full flow on a design canvas, then moved the winning direction into code.
+- **Code and testing:** it framed the React app, the eligibility and scoring config, and the analytics layer, and clicked through every path (hot, nurture, ineligible, out of area, control) in a test browser on desktop and mobile.
 
 ## Code map
 
