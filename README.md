@@ -2,7 +2,8 @@
 
 A redesigned Request for Information (RFI) flow for Evolve's owner acquisition funnel. The goal: **get more owners to finish the RFI without lowering the quality of the leads sent to sales.**
 
-- **Live prototype:** _added after the first deploy_
+- **Live prototype:** https://sofiafloresr95-sa.github.io/evolve-rfi-prototype/
+- **Source:** https://github.com/sofiafloresr95-sa/evolve-rfi-prototype
 - **Built by:** Sofia Flores, for the Evolve Senior Product Designer, Growth case study
 
 > Built for a hiring exercise. Not affiliated with Evolve. Claims shown (fees, guarantee, ratings, booking sites) are taken from Evolve's public owner landing page. Addresses, the property lookup and the service-area check are mocked.
