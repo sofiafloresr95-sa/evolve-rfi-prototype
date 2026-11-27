@@ -55,30 +55,42 @@ Not changed: Evolve's own property-type wording, first and last name as separate
 
 ## 3. Lift I expect and how I'd validate it
 
-These are planning estimates to size the tests, not predictions.
+**My hypothesis: completion goes from about 33% to roughly 40%.** No one can predict the real number before testing. Results like these vary a lot by audience, traffic source, device and season, and published test results are skewed toward the wins. I use these numbers for two things only: to decide which step to fix first, and to size the test (how many owners we need to detect a lift of this size). The first A/B test tells us the real effect for Evolve's owners, and that becomes the benchmark for every test after it.
 
-**Method.** The brief gives each drop-off as a share of everyone who starts. That hides how bad each step is on its own: if fewer owners leave at the address step, more reach the contact step, so the two numbers can't simply be subtracted. So I looked at each step on its own, assumed about 1% of owners are lost at each of the other steps, and applied a relative improvement to the two problem steps. The improvement ranges are my judgment. Published form tests (autocomplete, multi-step forms, explaining why a field is needed) often report bigger wins, but those are case studies published because they won, so I scaled them down to what a single solid A/B test usually achieves.
+**Step 1. What the brief tells us, per 100 owners who start:** about 30 leave at the address step, 35 more leave at the contact step, and about 33 finish. The other 1–2 are lost at the easier questions.
 
-Per 100 owners who start the RFI:
+**Step 2. Each step on its own.** The brief counts every drop-off out of the original 100, but each step only sees the owners who reached it:
 
-| | Today | With the changes | Main levers |
+| Step | Owners who reach it | Owners who leave | Kept by the step |
 | --- | --- | --- | --- |
-| Reach the address step | ~99 | ~99 | (Variant C changes who starts; measured separately) |
-| Leave at the address step (step on its own) | 30% | 22–26% (13–27% relative improvement) | Autocomplete, reason + privacy note, bedroom prefill |
-| Reach the contact step | ~68 | ~72–76 | More owners get past the address step |
-| Leave at the contact step (step on its own) | ~51% (35 of ~68) | ~38–46% (10–25% relative improvement) | "Why we ask", summary of answers, intent-based copy, better validation |
-| **Complete the RFI** | **~33** | **~39–47** | Combined, plus fewer ineligible owners reaching contact |
+| Address | ~99 | 30 | ~70% |
+| Contact | ~68 | 35 | **~49%** |
 
-**What this shows:** about half of the owners who reach the contact step leave there, which is far worse than the brief's 35% suggests at first glance. That's why most of the changes focus on that step.
+So the contact step is the weaker of the two: it loses about half the owners who reach it, even though "35% vs 30%" makes the steps sound similar. That's why most of the changes target it.
 
-Variant C's hero should also raise the **start rate** (visitors who answer question 1). That is measured separately from completion.
+**Step 3. The improvement I assume for each step.** This part is judgment. Published form tests often claim much bigger wins, but a single solid change usually moves a step by roughly 10–25%, so I stayed in that range:
+
+| Step | Main levers | Leave today | Leave with the changes |
+| --- | --- | --- | --- |
+| Address | Autocomplete, reason + privacy note, bedroom prefill | 30% | 22–26% |
+| Contact | "Why we ask", summary of answers, intent-based copy, better validation | ~51% | 38–46% |
+
+**Step 4. Multiply it through:**
+
+- **Low end:** ~99 × 74% ≈ 73 get past the address step, about 72 reach contact, and 54% of them finish: **about 39 of 100.**
+- **High end:** ~99 × 78% ≈ 77 get past the address step, about 76 reach contact, and 62% of them finish: **about 47 of 100.**
+
+That's how ~33% becomes a planning range of roughly 39–47%, with ~40% as the number I'd plan the test around.
+
+**Not included:** Variant C's hero should also raise the **start rate** (visitors who answer question 1). That's measured separately, so its effect isn't mixed into the completion estimate.
 
 **How I'd validate:**
 - A/B test each change behind a feature flag (the URL flags here stand in for that). Run the entry point (Test 1: control vs. C) and the "why we ask" copy (Test 2) as separate tests so results can be traced to a cause.
 - **Primary metric:** RFI completion rate (step view → lead submitted), with step-level drop-off from the `rfi_step_view` events.
 - **Guardrails for lead quality:** share of leads sales marks qualified (MQL rate), lead-to-signup rate, cost per MQL, and the share of invalid or fake phone numbers.
 - Segment by channel and device. I'd expect Variant C to help social and mobile traffic most.
-- Calculate sample size from current traffic and the smallest lift worth detecting before starting, and run full weeks.
+- Before starting, calculate the sample size from current traffic, using the hypothesis above (33% → ~40%) as the smallest lift worth detecting. Run full weeks so weekday and weekend owners are both included.
+- When a test ends, replace the assumed improvement with the measured one and re-rank what to fix next.
 
 **If testing didn't show improvement:**
 - **Contact:** try making phone optional for owners who choose "just exploring", or ask for email first and phone after the estimate is shown.
